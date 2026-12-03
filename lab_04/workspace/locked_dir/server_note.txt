@@ -1,0 +1,9 @@
+==================================================
+SERVER AUDIT NOTE
+==================================================
+Well done fixing directory execute permissions!
+Include the following audit code in your custom
+Nginx HTML page (/var/www/dev-tools/index.html):
+
+SERVER_AUDIT_CODE=UBUNTU_2604_OPS
+==================================================

@@ -1,0 +1,18 @@
+=== NGINX VERSION ===
+nginx version: nginx/1.28.3 (Ubuntu)
+=== SYSTEMD STATUS ===
+is-active: active
+is-enabled: enabled
+=== LISTENING PORT 8080 ===
+tcp   LISTEN 0      511          0.0.0.0:8080      0.0.0.0:*   
+=== RECENT JOURNALCTL LOGS ===
+Dec 03 14:05:26 T04-aelazab systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 03 14:05:26 T04-aelazab systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+Dec 03 14:06:56 T04-aelazab systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 03 14:06:56 T04-aelazab systemd[1]: nginx.service: Deactivated successfully.
+Dec 03 14:06:56 T04-aelazab systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+Dec 03 14:07:58 T04-aelazab systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 03 14:07:58 T04-aelazab systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+Dec 03 14:17:05 T04-aelazab systemd[1]: Reloading nginx.service - A high performance web server and a reverse proxy server...
+Dec 03 14:17:05 T04-aelazab nginx[6495]: 2026/12/03 14:17:05 [notice] 6495#6495: signal process started
+Dec 03 14:17:05 T04-aelazab systemd[1]: Reloaded nginx.service - A high performance web server and a reverse proxy server.
