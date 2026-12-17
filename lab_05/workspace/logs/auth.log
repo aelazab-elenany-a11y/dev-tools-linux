@@ -1,0 +1,5 @@
+2026-11-20 09:01:05 INFO  [auth] User 'alice' logged in from 10.0.0.12
+2026-11-20 09:03:20 ERROR [auth] Invalid password for user 'root' from 192.168.1.99
+2026-11-20 09:03:22 ERROR [auth] Invalid password for user 'root' from 192.168.1.99
+2026-11-20 09:03:25 ERROR [auth] IP 192.168.1.99 temporarily blocked
+2026-11-20 09:10:00 INFO  [auth] User 'bob' logged in from 172.16.0.8

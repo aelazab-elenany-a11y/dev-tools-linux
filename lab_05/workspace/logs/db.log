@@ -1,0 +1,4 @@
+2026-11-20 09:00:02 INFO  [db] Connection pool initialized (size=10)
+2026-11-20 09:06:40 WARN  [db] Slow query detected (1420ms)
+2026-11-20 09:11:18 ERROR [db] Deadlock detected on table 'orders'
+2026-11-20 09:14:55 INFO  [db] Checkpoint completed
